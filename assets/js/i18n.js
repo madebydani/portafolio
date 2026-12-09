@@ -11,8 +11,8 @@
    ========================================================================== */
 const I18N = {
   es: {
-    'meta.title': 'Daniel Chorro · Desarrollador multiplataforma y diseñador gráfico',
-    'meta.description': 'Portafolio de Daniel Chorro: desarrollador de aplicaciones multiplataforma en formación con base de diseño gráfico. Apps Android y web.',
+    'meta.title': 'Daniel Chorro · Desarrollador de aplicaciones multiplataforma',
+    'meta.description': 'Portafolio de Daniel Chorro: desarrollador de aplicaciones multiplataforma en formación. Apps Android y web.',
 
     'a11y.skip': 'Saltar al contenido',
     'a11y.home': 'Daniel Chorro, ir al inicio',
@@ -27,10 +27,10 @@ const I18N = {
     'nav.education': 'Formación',
     'nav.contact': 'Contacto',
 
-    'hero.eyebrow': 'Portafolio — Desarrollo y diseño',
+    'hero.eyebrow': 'Portafolio — Desarrollo de aplicaciones',
     'hero.hello': 'Hola, soy',
-    'hero.role': 'Desarrollador multiplataforma y diseñador gráfico',
-    'hero.lede': 'Estudio Desarrollo de Aplicaciones Multiplataforma y vengo del diseño gráfico. Construyo apps Android y web cuidando tanto <strong>cómo funcionan</strong> como <strong>cómo se ven</strong>.',
+    'hero.role': 'Desarrollador de aplicaciones multiplataforma',
+    'hero.lede': 'Estudio Desarrollo de Aplicaciones Multiplataforma. Construyo apps Android y web cuidando tanto <strong>cómo funcionan</strong> como <strong>cómo se ven</strong>.',
 
     'projects.title': 'Lo que he construido.',
     'projects.intro': 'Proyectos propios y de clase. El código de todos está publicado en GitHub.',
@@ -40,9 +40,9 @@ const I18N = {
     'filter.empty': 'Todavía no hay proyectos publicados con {tech}.',
 
     'about.label': '// sobre mí',
-    'about.title': 'Del diseño gráfico al código.',
-    'about.p1': 'Empecé en el diseño gráfico y acabé programando. Me quedo con lo mejor de los dos mundos: que una app funcione bien y que además se vea bien.',
-    'about.p2': 'Me gusta llevar un proyecto de principio a fin, desde el primer boceto hasta verlo funcionando en un móvil o en el navegador. Cuido la jerarquía, el espaciado y los detalles de la interfaz tanto como la lógica que hay detrás.',
+    'about.title': 'De la idea a la app funcionando.',
+    'about.p1': 'Estudio Desarrollo de Aplicaciones Multiplataforma y lo que más disfruto es la parte de construir: coger una idea, darle forma y llegar a algo que funciona.',
+    'about.p2': 'Me gusta llevar un proyecto de principio a fin, desde el primer boceto hasta verlo funcionando en un móvil o en el navegador, cuidando tanto la lógica como los detalles de la interfaz.',
     'about.p3': 'Por mi cuenta hago pequeñas herramientas para resolver problemas del día a día con el ordenador. También estoy aprendiendo a trabajar con agentes de IA, que me ahorran tiempo en lo repetitivo y me dejan centrarme en lo importante de cada proyecto.',
     'about.p4': 'Ahora mismo estoy terminando de formarme y buscando experiencia en proyectos reales.',
     'areas.mobile.t': 'Apps móviles',
@@ -51,8 +51,6 @@ const I18N = {
     'areas.web.d': 'Interfaces modernas y responsivas, y los servicios que les dan vida por detrás.',
     'areas.backend.t': 'Backend y datos',
     'areas.backend.d': 'Lógica de negocio, bases de datos y módulos a medida para Odoo.',
-    'areas.design.t': 'Diseño gráfico',
-    'areas.design.d': 'Composición, identidad visual y diseño digital con las herramientas de Adobe.',
 
     'projects.label': '// proyectos',
     'projects.more': '¿Quieres ver el resto?',
@@ -75,11 +73,9 @@ const I18N = {
     'stack.data.d': 'Bases de datos y módulos a medida',
     'stack.tools.t': 'Herramientas',
     'stack.tools.d': 'El día a día',
-    'stack.design.t': 'Diseño',
-    'stack.design.d': 'Gráfico, editorial y vídeo',
 
     'edu.label': '// formación',
-    'edu.title': 'Sistemas, diseño y, ahora, desarrollo.',
+    'edu.title': 'Mi recorrido.',
     'edu.cfgs': 'Ciclo Formativo de Grado Superior',
     'edu.cfgm': 'Ciclo Formativo de Grado Medio',
     'edu.current': 'En curso',
@@ -100,8 +96,8 @@ const I18N = {
   },
 
   en: {
-    'meta.title': 'Daniel Chorro · Cross-platform developer and graphic designer',
-    'meta.description': 'Portfolio of Daniel Chorro: cross-platform app developer in training with a graphic design background. Android and web apps.',
+    'meta.title': 'Daniel Chorro · Cross-platform application developer',
+    'meta.description': 'Portfolio of Daniel Chorro: cross-platform app developer in training. Android and web apps.',
 
     'a11y.skip': 'Skip to content',
     'a11y.home': 'Daniel Chorro, go to the top',
@@ -116,10 +112,10 @@ const I18N = {
     'nav.education': 'Education',
     'nav.contact': 'Contact',
 
-    'hero.eyebrow': 'Portfolio — Development and design',
+    'hero.eyebrow': 'Portfolio — Application development',
     'hero.hello': 'Hi, I’m',
-    'hero.role': 'Cross-platform developer and graphic designer',
-    'hero.lede': 'I study Cross-Platform Application Development and I come from graphic design. I build Android and web apps, caring as much about <strong>how they work</strong> as <strong>how they look</strong>.',
+    'hero.role': 'Cross-platform application developer',
+    'hero.lede': 'I study Cross-Platform Application Development. I build Android and web apps, caring as much about <strong>how they work</strong> as <strong>how they look</strong>.',
 
     'projects.title': 'What I’ve built.',
     'projects.intro': 'Personal and class projects. The code for all of them is on GitHub.',
@@ -129,9 +125,9 @@ const I18N = {
     'filter.empty': 'No published projects with {tech} yet.',
 
     'about.label': '// about',
-    'about.title': 'From graphic design to code.',
-    'about.p1': 'I started in graphic design and ended up programming. I keep the best of both worlds: an app that works well and also looks good.',
-    'about.p2': 'I like taking a project from start to finish, from the first sketch to seeing it running on a phone or in the browser. I care about hierarchy, spacing and interface details as much as the logic behind them.',
+    'about.title': 'From idea to working app.',
+    'about.p1': 'I study Cross-Platform Application Development and what I enjoy most is the building part: taking an idea, shaping it and ending up with something that works.',
+    'about.p2': 'I like taking a project from start to finish, from the first sketch to seeing it running on a phone or in the browser, caring as much about the logic as about the interface details.',
     'about.p3': 'In my own time I build small tools to solve everyday problems with my computer. I’m also learning to work with AI agents, which save me time on repetitive tasks and let me focus on what matters in each project.',
     'about.p4': 'Right now I’m finishing my studies and looking for experience on real projects.',
     'areas.mobile.t': 'Mobile apps',
@@ -140,8 +136,6 @@ const I18N = {
     'areas.web.d': 'Modern, responsive interfaces and the services that bring them to life.',
     'areas.backend.t': 'Backend and data',
     'areas.backend.d': 'Business logic, databases and custom modules for Odoo.',
-    'areas.design.t': 'Graphic design',
-    'areas.design.d': 'Composition, visual identity and digital design with Adobe tools.',
 
     'projects.label': '// projects',
     'projects.more': 'Want to see the rest?',
@@ -164,11 +158,9 @@ const I18N = {
     'stack.data.d': 'Databases and custom modules',
     'stack.tools.t': 'Tools',
     'stack.tools.d': 'Day to day',
-    'stack.design.t': 'Design',
-    'stack.design.d': 'Graphic, editorial and video',
 
     'edu.label': '// education',
-    'edu.title': 'Systems, design and, now, development.',
+    'edu.title': 'My path.',
     'edu.cfgs': 'Higher Vocational Training (CFGS)',
     'edu.cfgm': 'Intermediate Vocational Training (CFGM)',
     'edu.current': 'In progress',

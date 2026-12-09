@@ -242,14 +242,13 @@ const TECH_ICONS = {
   'Kotlin': 'kotlin', 'Java': 'java', 'Jetpack Compose': 'jetpackcompose',
   'Navigation Compose': 'jetpackcompose', 'Material 3': 'materialui',
   'Android Studio': 'androidstudio', 'Gradle': 'gradle', 'Firebase': 'firebase',
-  'HTML5': 'html5', 'CSS3': 'css3', 'JavaScript': 'javascript', 'TypeScript': 'typescript',
-  'Next.js': 'nextjs',
+  'HTML5': 'html5', 'CSS3': 'css3', 'JavaScript': 'javascript',
   'Python': 'python', 'Node.js': 'nodejs', 'PHP': 'php', 'C#': 'csharp', '.NET': 'dotnet', 'C': 'c',
   'MySQL': 'mysql', 'SQLite': 'sqlite', 'Odoo': 'odoo', 'Socket.IO': 'socketio', 'XML': 'xml',
   'Git': 'git', 'GitHub': 'github', 'Visual Studio Code': 'vscode', 'Netlify': 'netlify'
 };
 // Iconos negros que hay que invertir en el tema oscuro
-const MONO_ICONS = ['nextjs', 'github', 'socketio'];
+const MONO_ICONS = ['github', 'socketio'];
 
 function addTechIcons() {
   document.querySelectorAll('.tag:not([data-icon])').forEach(tag => {

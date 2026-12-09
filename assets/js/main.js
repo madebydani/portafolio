@@ -135,6 +135,7 @@ function renderProjects() {
 
   document.getElementById('filter-current').textContent = filterLabel(activeFilter);
   document.getElementById('filter-count').textContent = `→ ${visible.length} / ${PROJECTS.length}`;
+  addTechIcons();
 }
 
 // Opciones del desplegable, con el número de proyectos de cada una
@@ -234,7 +235,40 @@ const sectionObserver = new IntersectionObserver(entries => {
 
 document.querySelectorAll('main section').forEach(section => sectionObserver.observe(section));
 
+/* Iconos de tecnología -------------------------------------------------------
+   Cada etiqueta (.tag) con un nombre conocido recibe su icono de assets/img/tech/.
+   Para añadir uno: guarda el SVG en esa carpeta y apunta aquí el nombre. */
+const TECH_ICONS = {
+  'Kotlin': 'kotlin', 'Java': 'java', 'Jetpack Compose': 'jetpackcompose',
+  'Navigation Compose': 'jetpackcompose', 'Material 3': 'materialui',
+  'Android Studio': 'androidstudio', 'Gradle': 'gradle', 'Firebase': 'firebase',
+  'HTML5': 'html5', 'CSS3': 'css3', 'JavaScript': 'javascript', 'TypeScript': 'typescript',
+  'React': 'react', 'Next.js': 'nextjs', 'Tailwind CSS': 'tailwindcss',
+  'Python': 'python', 'Node.js': 'nodejs', 'PHP': 'php', 'C#': 'csharp', '.NET': 'dotnet', 'C': 'c',
+  'MySQL': 'mysql', 'SQLite': 'sqlite', 
+  'Supabase': 'supabase', 'Odoo': 'odoo', 'Socket.IO': 'socketio', 'XML': 'xml',
+  'Git': 'git', 'GitHub': 'github', 'Visual Studio Code': 'vscode', 'Netlify': 'netlify'
+};
+// Iconos negros que hay que invertir en el tema oscuro
+const MONO_ICONS = ['nextjs', 'github', 'socketio'];
+
+function addTechIcons() {
+  document.querySelectorAll('.tag:not([data-icon])').forEach(tag => {
+    const name = tag.textContent.trim();
+    tag.dataset.icon = '1';
+    const icon = TECH_ICONS[name];
+    if (!icon) return;
+    const img = document.createElement('img');
+    img.className = 'tag__icon' + (MONO_ICONS.includes(icon) ? ' tag__icon--mono' : '');
+    img.src = 'assets/img/tech/' + icon + '.svg';
+    img.alt = '';
+    img.loading = 'lazy';
+    tag.prepend(img);
+  });
+}
+
 /* Arranque ----------------------------------------------------------------- */
 translatePage();
 renderFilter();
 renderProjects();
+addTechIcons();

@@ -243,10 +243,9 @@ const TECH_ICONS = {
   'Navigation Compose': 'jetpackcompose', 'Material 3': 'materialui',
   'Android Studio': 'androidstudio', 'Gradle': 'gradle', 'Firebase': 'firebase',
   'HTML5': 'html5', 'CSS3': 'css3', 'JavaScript': 'javascript', 'TypeScript': 'typescript',
-  'React': 'react', 'Next.js': 'nextjs', 'Tailwind CSS': 'tailwindcss',
+  'Next.js': 'nextjs',
   'Python': 'python', 'Node.js': 'nodejs', 'PHP': 'php', 'C#': 'csharp', '.NET': 'dotnet', 'C': 'c',
-  'MySQL': 'mysql', 'SQLite': 'sqlite', 
-  'Supabase': 'supabase', 'Odoo': 'odoo', 'Socket.IO': 'socketio', 'XML': 'xml',
+  'MySQL': 'mysql', 'SQLite': 'sqlite', 'Odoo': 'odoo', 'Socket.IO': 'socketio', 'XML': 'xml',
   'Git': 'git', 'GitHub': 'github', 'Visual Studio Code': 'vscode', 'Netlify': 'netlify'
 };
 // Iconos negros que hay que invertir en el tema oscuro

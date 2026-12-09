@@ -97,7 +97,21 @@ const PROJECTS = [
     tech: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Navigation Compose'],
     filters: ['kotlin'],
     repo: 'https://github.com/madebydani/FitnessApp',
-    media: 'none'
+    media: 'phone',
+    images: [
+      {
+        src: 'assets/img/projects/fitnessapp-perfil.webp',
+        width: 540, height: 1200,
+        caption: { es: 'Perfil', en: 'Profile' },
+        alt: { es: 'Pantalla de perfil con foto, nombre, correo, edad, género, altura, peso y objetivo principal.', en: 'Profile screen with photo, name, email, age, gender, height, weight and main goal.' }
+      },
+      {
+        src: 'assets/img/projects/fitnessapp-seguiment.webp',
+        width: 540, height: 1200,
+        caption: { es: 'Seguimiento', en: 'Tracking' },
+        alt: { es: 'Pantalla de seguimiento con peso actual, peso objetivo, IMC y formulario para registrar un peso.', en: 'Tracking screen with current weight, target weight, BMI and a form to log a weight.' }
+      }
+    ]
   },
 
   {
